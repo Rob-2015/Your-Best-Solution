@@ -32,7 +32,7 @@ Because most tenders start with pass-or-fail gates. Financial standing is often 
 
 ### Do I need Cyber Essentials to bid for public sector contracts?
 
-Often, yes. UK central government has required Cyber Essentials since 2014 for contracts that involve handling certain personal information or supplying certain ICT services, and many councils, NHS bodies, defence primes and Tier-1 manufacturers now ask for it as standard. Cyber Essentials Plus adds an independent technical audit. Basic certification typically takes 4 to 8 weeks and Plus 2 to 3 months. YBSL is a CyberSmart Registered Partner for both.
+Often, yes. UK central government has required Cyber Essentials since 2014 for contracts that involve handling certain personal information or supplying certain ICT services, and many councils, NHS bodies, defence primes and Tier-1 manufacturers now ask for it as standard. Cyber Essentials Plus adds an independent technical audit. Basic certification typically takes 2 to 6 weeks, and Plus another 4 to 8 weeks, which must be done within 3 months of the basic certificate. YBSL is a CyberSmart Registered Partner for both.
 
 ### Do I need a Carbon Reduction Plan to win government contracts?
 
@@ -40,7 +40,7 @@ For major central government contracts, yes. Under PPN 006 and the Procurement A
 
 ### How long does it take to get ISO 9001, Cyber Essentials and other certifications?
 
-Longer than most people expect, which is why timing matters. As a guide: Cyber Essentials 4 to 8 weeks, a GDPR alignment programme 4 to 8 weeks, Cyber Essentials Plus 2 to 3 months, ISO 9001 3 to 6 months, ISO 45001 or ISO 14001 4 to 6 months and ISO 27001 6 to 12 months. If you can see a contract coming six months out, that is exactly the lead time you need. Start when the tender appears and you are usually too late.
+Longer than most people expect, which is why timing matters. As a guide for a manufacturer with 10 to 500 staff going for its first certificate on a single site: Cyber Essentials 2 to 6 weeks, Cyber Essentials Plus 4 to 8 weeks (it must be done within 3 months of Cyber Essentials), GDPR alignment 6 to 12 weeks (there's no general certificate at the end), ISO 9001 4 to 8 months, ISO 27001 4 to 9 months, ISO 14001:2026 5 to 10 months, ISO 45001 6 to 12 months, and 9001, 14001 and 45001 as one integrated system 6 to 12 months. Six months' warning covers the cyber certificates and, usually, ISO 9001, but not ISO 27001 or ISO 45001 from a standing start. Buyers usually ask for certificates at the selection stage, before anyone reads your price, so start when the tender appears and you are usually too late.
 
 ### What is the Cure Alliance?
 
