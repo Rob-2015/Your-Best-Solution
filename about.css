@@ -51,7 +51,7 @@
 
 /* The fixed header is 100-112px tall, so anchor jumps land below it
    (same approach home.css uses for #alliance) */
-#about, #story, #ab-alliance, #resources { scroll-margin-top: 120px; }
+#about, #story, #ab-alliance, #resources, #films { scroll-margin-top: 120px; }
 
 .ab :focus-visible { outline: 3px solid var(--ab-navy); outline-offset: 3px; border-radius: 4px; }
 .ab-band :focus-visible { outline-color: #fff; }
@@ -274,6 +274,44 @@
 .ab-h3 { font-weight: 800; color: var(--ab-navy); margin-bottom: 0.6rem; }
 .ab-res p { margin-bottom: 1rem; }
 .ab-res .ab-link { display: inline-block; }
+
+/* ---------- Two short films (homepage) ---------- */
+.ab-films { margin-bottom: clamp(2.5rem, 6vw, 4rem); }
+.ab-films .ab-h2 { margin-bottom: 0.9rem; }
+.ab-films__intro { color: var(--ab-muted); margin-bottom: 1.75rem; }
+.ab-film-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.ab-film {
+  display: flex; flex-direction: column;
+  background: #fff; border: 1px solid var(--ab-line); border-top: 6px solid var(--ab-orange);
+  border-radius: 14px; padding: 1.25rem;
+}
+.ab-film--teal { border-top-color: var(--ab-teal); }
+.ab-film__img { position: relative; display: block; margin-bottom: 1rem; border-radius: 8px; overflow: hidden; cursor: pointer; line-height: 0; }
+.ab-film__img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.ab-film__play {
+  position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px;
+  border-radius: 50%; background: var(--ab-orange); border: 3px solid #fff; box-shadow: 0 2px 12px rgba(0,0,0,.35);
+  transition: transform .2s;
+}
+.ab-film__play::after {
+  content: ""; position: absolute; left: 27px; top: 20px;
+  border-style: solid; border-width: 13px 0 13px 21px; border-color: transparent transparent transparent #fff;
+}
+.ab-film__img:hover .ab-film__play, .ab-film__img:focus-visible .ab-film__play { transform: scale(1.08); }
+.ab-film .ab-h3 { margin-bottom: 0.5rem; }
+.ab-film .ab-res__meta { color: var(--ab-orange-text); }
+.ab-film--teal .ab-res__meta { color: var(--ab-teal); }
+.ab-film p { margin-bottom: 1rem; }
+.ab-film .ab-link { margin-top: auto; }
+@media (max-width: 860px) { .ab-film-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Full-screen video player (shared with resources.html via style.css) */
+.vplayer { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; background: #000; }
+.vplayer[hidden] { display: none; }
+.vplayer__stage { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.vplayer__stage iframe, .vplayer__stage video { width: 100%; height: 100%; max-width: 100vw; max-height: 100vh; border: 0; background: #000; }
+.vplayer__close { position: absolute; top: 12px; right: 16px; z-index: 2; width: 48px; height: 48px; border: 2px solid #fff; border-radius: 50%; background: rgba(0,0,0,.55); color: #fff; font-size: 30px; line-height: 40px; cursor: pointer; }
+.vplayer__close:focus-visible { outline: 3px solid var(--ab-orange, #E87722); outline-offset: 2px; }
 
 /* ---------- Layout breakpoints (no font-size changes here) ---------- */
 @media (min-width: 1000px) {
