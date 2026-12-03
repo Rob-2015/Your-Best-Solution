@@ -31,7 +31,8 @@
     var media;
     if (kind === 'yt') {
       media = document.createElement('iframe');
-      media.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(src) + '?autoplay=1&rel=0&modestbranding=1';
+      media.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(src) + '?autoplay=1&rel=0&modestbranding=1' +
+        (trigger && trigger.getAttribute('data-cc') === 'on' ? '&cc_load_policy=1&cc_lang_pref=en&hl=en-GB' : '');
       media.title = 'Video player';
       media.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
       media.setAttribute('allowfullscreen', '');
