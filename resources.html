@@ -136,26 +136,24 @@
           <a class="rel-link" href="how-we-get-you-tender-ready.pdf" target="_blank" rel="noopener">Download the PDF<span class="sr-only"> (opens in a new tab)</span></a>
         </article>
         <article class="media-card media-card--orange">
-          <a class="media-card__img media-card__img--video" href="https://www.youtube.com/watch?v=LzSptVm0-0U" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+          <a class="media-card__img media-card__img--video" href="https://www.youtube.com/watch?v=LzSptVm0-0U" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-play-yt="LzSptVm0-0U">
             <picture><source srcset="assets/film-why-manufacturers-lose-tenders.webp" type="image/webp"><img src="assets/film-why-manufacturers-lose-tenders.jpg" width="960" height="540" alt=""></picture>
             <span class="media-card__play"></span>
           </a>
-          <p class="media-card__meta">Film &middot; 3 min 20 &middot; YouTube</p>
+          <p class="media-card__meta">Film &middot; 3 min 20 &middot; Plays full screen</p>
           <h3>Why Good UK Manufacturers Lose Tenders</h3>
           <p>Buyers don't score what you know. They score what you can prove. Three minutes on where good manufacturers drop marks before their price is even seen, and how we get you tender-ready.</p>
-          <a class="rel-link" href="https://www.youtube.com/watch?v=LzSptVm0-0U" target="_blank" rel="noopener">Watch on YouTube<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="rel-link" href="https://www.youtube.com/watch?v=LzSptVm0-0U" target="_blank" rel="noopener" data-play-yt="LzSptVm0-0U">Watch the film<span class="sr-only"> (plays full screen)</span></a>
         </article>
         <article class="media-card media-card--teal" id="contender-cartoon">
-          <div class="media-card__img">
-            <video controls preload="none" playsinline width="960" height="540" poster="assets/contender-cartoon-poster.jpg" aria-label="Contender cartoon: how Contender gets your tender evidence ready">
-              <source src="assets/contender-cartoon.mp4" type="video/mp4">
-              <a href="assets/contender-cartoon.mp4">Download the Contender cartoon (MP4)</a>
-            </video>
-          </div>
-          <p class="media-card__meta">Cartoon &middot; 1 min 30 &middot; Plays here</p>
+          <a class="media-card__img media-card__img--video" href="assets/contender-cartoon.mp4" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true" data-play-mp4="assets/contender-cartoon.mp4">
+            <picture><source srcset="assets/contender-cartoon-poster.webp" type="image/webp"><img src="assets/contender-cartoon-poster.jpg" width="960" height="540" alt=""></picture>
+            <span class="media-card__play"></span>
+          </a>
+          <p class="media-card__meta">Cartoon &middot; 1 min 30 &middot; Plays full screen</p>
           <h3>Meet Contender</h3>
           <p>Another tender lands, and somewhere in that pile is the evidence you need. See how Contender organises your proof, checks you're ready before you submit, and brings in a senior bid manager and 16 vetted specialists when there's a gap.</p>
-          <a class="rel-link" href="assets/contender-cartoon.mp4" target="_blank" rel="noopener">Open the video full size<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="rel-link" href="assets/contender-cartoon.mp4" target="_blank" rel="noopener" data-play-mp4="assets/contender-cartoon.mp4">Watch the cartoon<span class="sr-only"> (plays full screen)</span></a>
         </article>
       </div>
 
@@ -251,5 +249,69 @@
     </div>
   </footer>
 </main>
+<div class="vplayer" id="vplayer" hidden role="dialog" aria-modal="true" aria-label="Video player">
+  <button type="button" class="vplayer__close" aria-label="Close video">&times;</button>
+  <div class="vplayer__stage"></div>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('vplayer');
+  if (!box) return;
+  var stage = box.querySelector('.vplayer__stage');
+  var closeBtn = box.querySelector('.vplayer__close');
+  var lastFocus = null;
+  function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement; }
+  function goFull(el) {
+    var fn = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (fn) { try { var p = fn.call(el); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+  }
+  function close() {
+    if (box.hidden) return;
+    if (fsElement()) { var ex = document.exitFullscreen || document.webkitExitFullscreen; if (ex) { try { ex.call(document); } catch (e) {} } }
+    stage.innerHTML = '';
+    box.hidden = true;
+    document.documentElement.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+  function open(kind, src, trigger) {
+    lastFocus = trigger;
+    stage.innerHTML = '';
+    var media;
+    if (kind === 'yt') {
+      media = document.createElement('iframe');
+      media.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(src) + '?autoplay=1&rel=0&modestbranding=1';
+      media.title = 'Video player';
+      media.allow = 'autoplay; fullscreen; encrypted-media; picture-in-picture';
+      media.setAttribute('allowfullscreen', '');
+    } else {
+      media = document.createElement('video');
+      media.src = src;
+      media.controls = true;
+      media.autoplay = true;
+      media.setAttribute('playsinline', '');
+      media.addEventListener('ended', close);
+    }
+    stage.appendChild(media);
+    box.hidden = false;
+    document.documentElement.style.overflow = 'hidden';
+    closeBtn.focus();
+    if (box.requestFullscreen || box.webkitRequestFullscreen) { goFull(box); }
+    else if (media.webkitEnterFullscreen) { try { media.webkitEnterFullscreen(); } catch (e) {} }
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-play-yt],[data-play-mp4]');
+    if (!t) return;
+    e.preventDefault();
+    if (t.hasAttribute('data-play-yt')) open('yt', t.getAttribute('data-play-yt'), t);
+    else open('mp4', t.getAttribute('data-play-mp4'), t);
+  });
+  closeBtn.addEventListener('click', close);
+  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+  function onFs() { if (!fsElement() && !box.hidden) close(); }
+  document.addEventListener('fullscreenchange', onFs);
+  document.addEventListener('webkitfullscreenchange', onFs);
+})();
+</script>
 </body>
 </html>
