@@ -628,7 +628,7 @@
      "name": "What happens to my details?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We use your name, email and company details to send your results and occasional relevant insights, and hold them in our CRM. You can unsubscribe at any time. Our privacy policy explains exactly how your data is handled."
+      "text": "We use your name, email and company details to send your results, and hold them in our CRM. We only send other insights if you tick the optional box. You can unsubscribe at any time. Our privacy policy explains exactly how your data is handled."
      }
     }
    ]
@@ -710,7 +710,11 @@
                         </div>
                         <div class="checkbox-group">
                             <input type="checkbox" id="consent" required>
-                            <label for="consent" class="checkbox-label">I'm happy for Your Best Solution to send me my results and occasional relevant insights.</label>
+                            <label for="consent" class="checkbox-label">Please email me my results and report.</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="insights">
+                            <label for="insights" class="checkbox-label">Optional: I'm also happy to get occasional tender and compliance insights from Your Best Solution. I can unsubscribe at any time.</label>
                         </div>
                         <button class="cta-button" style="width: 100%; margin-top: 1.5rem;" onclick="submitToHubSpot()">Show my score</button>
                     </div>
@@ -768,7 +772,7 @@
                 </div>
                 <div class="si-faq">
                     <h3>What happens to my details?</h3>
-                    <p>We use your name, email and company details to send your results and occasional relevant insights, and hold them in our CRM. You can unsubscribe at any time. Our <a href="privacy-policy.html">privacy policy</a> explains exactly how your data is handled.</p>
+                    <p>We use your name, email and company details to send your results, and hold them in our CRM. We only send other insights if you tick the optional box. You can unsubscribe at any time. Our <a href="privacy-policy.html">privacy policy</a> explains exactly how your data is handled.</p>
                 </div>
                 <p class="si-reviewed">Created by <a href="/#about">Rob Atkins</a>, Founder &amp; Principal Consultant, Your Best Solution Limited. Last updated <time datetime="2026-10-20">20 October 2026</time>.</p>
             </section>
@@ -996,13 +1000,14 @@
             }
 
             if (!consent) {
-                alert('Please agree to receive results and insights');
+                alert('Please tick the box so we can email you your results');
                 return;
             }
 
             formData.lastName = lastName;
             formData.company = company;
             formData.phone = phone;
+            formData.insights = document.getElementById('insights').checked;
 
             calculateAndSubmit();
         }
@@ -1012,7 +1017,11 @@
         const HUBSPOT_PORTAL_ID = '147989593';
         const HUBSPOT_FORM_ID = '69657ceb-f1df-43bf-addb-de7ffc805626';
         const HUBSPOT_MARKETING_SUBSCRIPTION_ID = 2274266819; // Marketing Information
-        const CONSENT_TEXT = "I'm happy for Your Best Solution to send me my results and occasional relevant insights.";
+        // Results email must use its own HubSpot subscription type ("Screening results"), NOT Marketing Information,
+        // so people who skip the optional insights box still get their results. Paste its ID here before going live.
+        const HUBSPOT_RESULTS_SUBSCRIPTION_ID = null;
+        const CONSENT_TEXT = "Please email me my results and report.";
+        const INSIGHTS_TEXT = "Optional: I'm also happy to get occasional tender and compliance insights from Your Best Solution. I can unsubscribe at any time.";
 
         const RED_BELOW = 40;      // any area under this is red
         const HEALTHY_FROM = 70;   // overall at or above this, with no red areas, is healthy
@@ -1140,7 +1149,10 @@
                         consent: {
                             consentToProcess: true,
                             text: CONSENT_TEXT,
-                            communications: [{ value: true, subscriptionTypeId: HUBSPOT_MARKETING_SUBSCRIPTION_ID, text: CONSENT_TEXT }]
+                            communications: [
+                                { value: true, subscriptionTypeId: HUBSPOT_RESULTS_SUBSCRIPTION_ID, text: CONSENT_TEXT },
+                                { value: !!formData.insights, subscriptionTypeId: HUBSPOT_MARKETING_SUBSCRIPTION_ID, text: INSIGHTS_TEXT }
+                            ]
                         }
                     }
                 })
