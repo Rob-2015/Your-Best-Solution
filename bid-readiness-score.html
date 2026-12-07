@@ -731,7 +731,7 @@
                         <p style="margin:.7rem 0 0;font-size:.9rem;color:#4A5568;">Your personal report, area by area, with your first three steps. You can download it as a PDF.</p>
                     </div>
                     <div style="text-align: center; margin: 0 0 2rem;">
-                        <a href="https://bookings.cloud.microsoft/book/ComprehensiveHealthAssessmentDiscussionDescriptionAfree@yourbestsolution.co.uk/?ismsaljsauthenabled=true" target="_blank" rel="noopener" class="cta-button">Book Your Comprehensive Health Assessment Now!</a>
+                        <a href="https://bookings.cloud.microsoft/book/ComprehensiveHealthAssessmentDiscussionDescriptionAfree@yourbestsolution.co.uk/?ismsaljsauthenabled=true" target="_blank" rel="noopener" class="cta-button">Talk Through Your Results: Free 30-Minute Call</a>
                     </div>
 
                     <div class="bc-note">
@@ -1031,13 +1031,8 @@
             const reds = CATEGORIES.filter(c => scores.categories[c] < RED_BELOW);
             const weakest = CATEGORIES.reduce((a, b) => (scores.categories[b] < scores.categories[a] ? b : a));
             const opener = "Most manufacturers I meet are losing tenders they should be winning, and the buyer never tells them why.";
-            // Fee is priced by company size (no figures in customer copy)
-            const size = (answers[0] !== undefined) ? QUESTIONS[0].answers[answers[0]].text : '';
-            const feeLine = size === 'Sole trader'
-                ? "The fee is set by the size of your business, so as a sole trader you only pay for the depth of review you actually need."
-                : size
-                ? `The fee is set by the size of your business, so a firm of ${size.replace('employees', 'people')} only pays for the depth of review it actually needs.`
-                : "The fee is set by the size of your business, so you only pay for the depth of review you actually need.";
+            // The Assessment is a fixed fee, shown openly
+            const feeLine = "The Assessment is a fixed fee of £995, whatever the size of your business, and you'll know exactly what you get before you commit.";
 
             if (reds.length) {
                 const which = reds.length === 1

@@ -284,7 +284,7 @@ function render() {
   const who = profile.first ? esc(profile.first) : "";
   const company = profile.company ? esc(profile.company) : "";
   const svcBy = Object.fromEntries(DATA.svcs.map((s) => [s.n, s]));
-  const book = (label = "Book Your Comprehensive Health Assessment Now!", cls = "btn-xl") => `<a class="btn btn-book ${cls}" href="${BOOK}" target="_blank" rel="noopener">${label}</a>`;
+  const book = (label = "Talk Through Your Results: Free 30-Minute Call", cls = "btn-xl") => `<a class="btn btn-book ${cls}" href="${BOOK}" target="_blank" rel="noopener">${label}</a>`;
   const circ = 2 * Math.PI * 92;
   let h = "";
 

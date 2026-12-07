@@ -78,7 +78,7 @@ No, and anyone who promises that is selling you something. Nobody controls a buy
 
 Source: https://yourbestsolution.co.uk/protecting-the-production-line.pdf
 
-An 8-page briefing by Rob Atkins on what the 2026 cyber data means for UK manufacturers and the tenders they want to win. Headline figures it reports: manufacturing took 27.7% of all cyber attacks, the most of any sector for the fifth year running (IBM X-Force 2026); 61% of manufacturing breaches involved ransomware and 61% involved a third party such as a supplier (Verizon DBIR 2026); the Jaguar Land Rover attack cost the UK economy an estimated £2bn and hit around 5,000 supply chain firms (Cyber Monitoring Centre). It covers the five threats that matter most (ransomware, unpatched systems, supply chain attacks, phone and text scams, and intellectual property leaking through AI tools), how attackers get in, what an attack really costs, why a manufacturer is its customers' supply chain risk, and the fixes that make the biggest difference.
+An 8-page briefing by Rob Atkins on what the 2026 cyber data means for UK manufacturers and the tenders they want to win. Headline figures it reports: manufacturing accounted for 27.7% of the cyber incidents IBM X-Force handled, the most of any sector for the fifth year running (IBM X-Force 2026); 61% of manufacturing breaches involved ransomware and 61% involved a third party such as a supplier (Verizon DBIR 2026); the Jaguar Land Rover attack cost the UK economy an estimated £2bn and hit around 5,000 supply chain firms (Cyber Monitoring Centre). It covers the five threats that matter most (ransomware, unpatched systems, supply chain attacks, phone and text scams, and intellectual property leaking through AI tools), how attackers get in, what an attack really costs, why a manufacturer is its customers' supply chain risk, and the fixes that make the biggest difference.
 
 ## Question: Do I need Cyber Essentials to bid for a government contract?
 URL: https://yourbestsolution.co.uk/do-i-need-cyber-essentials.html
@@ -198,7 +198,7 @@ PDF: https://yourbestsolution.co.uk/protecting-the-production-line.pdf
 If you run a UK manufacturing business, your production line is now the most attacked target in the economy, and your cyber position is quietly deciding which tenders you can even bid for. I've spent 30 years selling technology into businesses like yours, and the pattern never changes. The MD knows cyber matters, it sits on the list, then a big order lands and it slips another quarter. This briefing pulls together the latest 2026 figures and keeps only what a busy MD needs: what's hitting manufacturers, what it costs and the handful of things that make the biggest difference. Is that okay? Good, let's get into it.
 
 ### Manufacturing by the numbers, 2026
-- 27.7% of all attacks: Manufacturing took more cyber attacks than any other sector last year, for the fifth year running (IBM X-Force 2026).
+- 27.7% of incidents: Manufacturing accounted for more of the incidents IBM X-Force handled than any other sector last year, for the fifth year running (IBM X-Force 2026).
 - 61% ransomware: Of manufacturing breaches involved ransomware, and malware of some kind was in 75% (Verizon DBIR 2026).
 - 61% third party: Of manufacturing breaches involved a supplier, vendor or partner (Verizon DBIR 2026).
 - £3m per UK breach: The average cost of a UK breach, with about 225 days to find and contain it (IBM UK Cost of a Data Breach 2026). The worldwide average for industrial businesses is £4m.
