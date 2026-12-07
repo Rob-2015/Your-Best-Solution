@@ -1326,3 +1326,18 @@ picture { display: contents; }
 .tm-hero h1.tm-topline { margin:28px 0 14px; }
 .tm-hero h1.tm-topline + .tm-headline { margin-top:0; }
 @media (max-width: 600px) { .tm-hero h1.tm-topline { margin-top:12px; } }
+
+/* ===== Hero clarity pass (Dec 2026): plain promise first, slogans after the team picture ===== */
+.tm-hero h1.tm-h1 { font-family:var(--fh); font-weight:800; color:var(--navy); font-size:clamp(30px, 4.4vw, 52px); line-height:1.1; letter-spacing:-0.02em; max-width:960px; margin:28px auto 0; text-wrap:balance; }
+.tm-hero h1.tm-h1 .oc { color:var(--orange); }
+.tm-strap { font-family:var(--fh); font-weight:600; color:var(--navy-ink); font-size:clamp(19px, 2.1vw, 26px); line-height:1.35; max-width:860px; margin:16px auto 0; text-wrap:balance; }
+.tm-support { font-family:var(--fb); font-weight:400; color:var(--mid); font-size:clamp(16px, 1.45vw, 19px); line-height:1.6; max-width:760px; margin:14px auto 0; text-wrap:pretty; }
+.tm-hero .tm-cta-row { margin-top:24px; }
+.tm-hero .tm-hospital + .tm-headline { margin-top:6px; }
+.tm-hero .tm-hospital ~ .tm-lead { color:var(--green); margin-top:10px; }
+@media (max-width: 600px) {
+  .tm-hero h1.tm-h1 { margin-top:12px; }
+  .tm-hero .tm-cta-row { flex-direction:column; align-items:stretch; }
+  .tm-hero .tm-btn { justify-content:center; }
+}
+.tm-hero .tm-hospital + .tm-headline { font-size:clamp(22px, 2.6vw, 34px); font-weight:800; line-height:1.15; }
