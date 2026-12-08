@@ -1056,7 +1056,7 @@
 
             if (overall >= HEALTHY_FROM) {
                 return {
-                    type: 'Healthy',
+                    type: 'Green',
                     focus: weakest,
                     paras: [
                         `${opener} The good news is your foundations look solid: you scored ${overall}%.`,
@@ -1069,7 +1069,7 @@
             }
 
             return {
-                type: 'Middle',
+                type: 'Amber',
                 focus: weakest,
                 paras: [
                     `${opener} There's no single red area dragging you down, but at ${overall}% there are gaps a sharper competitor will exploit, and ${weakest} at ${rounded[weakest]}% is where I'd look first.`,
