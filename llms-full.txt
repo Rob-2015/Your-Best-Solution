@@ -343,7 +343,7 @@ Compliance checks, portal submission and post-result debriefs.
 Usually because the answer did not match the question, not because the capability was missing. Evaluators mark quality and method statements against published criteria, in the order they are written. A generic answer that talks about what you do well, rather than what was asked, loses marks even when the evidence exists somewhere in the business. Answer in scoring order, and put a document behind every claim.
 
 **How much is social value worth in a government tender?**
-At least 10% of the total score on central government contracts. Under PPN 002, central government departments, agencies and non-departmental public bodies must give social value a minimum 10% weighting on procurements under the Procurement Act 2023 started on or after 1 October 2025. On a close contest, that 10% is often the whole margin between first and second.
+At least 10% of the total score on central government contracts, and from 1 January 2027 at least 20% on contracts of £5m or more. Under PPN 002, central government departments, agencies and non-departmental public bodies must give social value a minimum 10% weighting on procurements under the Procurement Act 2023 started on or after 1 October 2025. PPN 026 replaces it for procurements starting on or after 1 January 2027: at least 10% on contracts from £1m to under £5m, at least 20% on contracts of £5m or more, and no minimum below £1m. On a close contest, that weighting is often the whole margin between first and second.
 
 **What should a manufacturer have ready before a tender lands?**
 An evidence library you can draw on in minutes. That means current certificates, your insurance schedule, the last two or three years of accounts, your key policies, three recent case studies, a training matrix and, for larger government work, a published Carbon Reduction Plan. Review it every quarter, not the week a bid arrives.
@@ -809,7 +809,7 @@ TUPE readiness, right-to-work checks, grievance procedures and whistleblowing po
 It is a legal requirement if your annual turnover is £36 million or more, under section 54 of the Modern Slavery Act 2015. Many buyers ask smaller suppliers for one anyway, or for a description of how they check their supply chain. Publish it on your website, have a director approve it, and update it every year.
 
 **How do HR policies score in social value?**
-They are where much of the social value score is evidenced. Central government gives social value at least a 10% weighting under PPN 002, and evaluators look for specifics: Real Living Wage, apprenticeships, an equality action plan with targets, and wellbeing support you can describe in detail. Good practice that is not written down scores the same as no practice at all.
+They are where much of the social value score is evidenced. Central government gives social value at least a 10% weighting under PPN 002, rising to at least 20% on contracts of £5m or more from 1 January 2027 under PPN 026, and evaluators look for specifics: Real Living Wage, apprenticeships, an equality action plan with targets, and wellbeing support you can describe in detail. Good practice that is not written down scores the same as no practice at all.
 
 **What HR documents should a manufacturer have before bidding?**
 An equality, diversity and inclusion policy, a Modern Slavery statement, whistleblowing, grievance and disciplinary procedures, compliant employment contracts and consistent right-to-work records. If the contract could involve staff transferring, add a TUPE plan. Review the set once a year.
@@ -961,7 +961,7 @@ Key-person succession planning and audit-ready training documentation.
 A training matrix is a grid showing each person, the skills and qualifications they hold, when they were achieved and when they expire. It turns the claim of a competent workforce into evidence an evaluator can check. Without one, a method statement is just an assertion.
 
 **Do apprenticeships count as social value in tenders?**
-Yes. Skills and employment are among the most common social value themes, and central government gives social value at least a 10% weighting under PPN 002. To score, the commitment has to be specific: how many apprentices, at what level, by when, and how you will report progress.
+Yes. Skills and employment are among the most common social value themes, and central government gives social value at least a 10% weighting under PPN 002, rising to at least 20% on contracts of £5m or more from 1 January 2027 under PPN 026. To score, the commitment has to be specific: how many apprentices, at what level, by when, and how you will report progress.
 
 **Which qualifications matter most on manufacturing tenders?**
 It depends on the contract, but buyers commonly look for IOSH Managing Safely for supervisors, NEBOSH for whoever leads health and safety, relevant NVQs and trade certificates, first aid cover, and equipment tickets such as forklift licences. What matters most is that every certificate is current and on the matrix.
