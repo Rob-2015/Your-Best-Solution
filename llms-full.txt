@@ -104,7 +104,7 @@ JLR isn't a client of ours, and I'm not suggesting Cyber Essentials would have p
 
 ### Common questions
 - Is Cyber Essentials a legal requirement? No. It's a government-backed certification scheme, and no law makes every business hold it. It becomes a requirement when a buyer writes it into a tender or contract, and then it can decide whether you're allowed to bid.
-- How long does Cyber Essentials take? If your answers are ready, the self-assessment might take about an hour and results usually come back in about three days. If you fail, you get two working days to fix the issues and resubmit. For a manufacturer starting from scratch, I'd allow four to eight weeks, because of the work needed before you apply.
+- How long does Cyber Essentials take? If your answers are ready, the self-assessment might take about an hour and results usually come back in about three days. If you fail, you get two working days to fix the issues and resubmit. For a manufacturer starting from scratch, I'd allow two to six weeks, because of the work needed before you apply.
 - Do I need Cyber Essentials or Cyber Essentials Plus? Follow the tender. Cyber Essentials is a verified self-assessment, and Plus adds independent technical testing. PPN 014 covers both, and the buyer decides what it needs based on risk. If the documents aren't clear, ask the buyer through the tender's clarification process.
 - Can I offer something equivalent instead? PPN 014 lets suppliers show equivalent controls another way, normally verified by a technically competent, independent third party. Evidence equivalent to Plus must always be independently verified. It's usually simpler to hold the certificate than to argue the point in the middle of a bid.
 - Do my subcontractors need Cyber Essentials as well? It depends on the contract. The government's Model Services Contract requires relevant subcontractors to hold it or an equivalent. Your own certificate doesn't cover third parties such as your cloud providers, so check what the buyer expects of them.
@@ -1042,7 +1042,7 @@ Often, but not on every contract. Central government and NHS buyers should ask f
 Both cover the same five controls: firewalls, secure configuration, user access control, malware protection and security update management. Cyber Essentials is a self-assessment that is independently verified. Cyber Essentials Plus adds a hands-on technical audit, where an assessor tests your devices and systems. Plus has to be completed within three months of passing the basic certification.
 
 **How long does Cyber Essentials take?**
-Basic Cyber Essentials typically takes four to eight weeks for a manufacturer, including fixing what the self-assessment uncovers. Cyber Essentials Plus usually takes two to three months. Both last 12 months, so book the renewal well before the expiry date, ideally ahead of your next tender deadline.
+Basic Cyber Essentials typically takes two to six weeks for a manufacturer, including fixing what the self-assessment uncovers. Cyber Essentials Plus usually takes a further four to eight weeks, and must be done within three months of the basic certificate. Both last 12 months, so book the renewal well before the expiry date, ideally ahead of your next tender deadline.
 
 Sources: PPN 014: Cyber Essentials Scheme (GOV.UK) https://www.gov.uk/government/publications/ppn-014-cyber-essentials-scheme/ppn-014-cyber-essentials-scheme-html; Cyber Essentials overview (NCSC) https://www.ncsc.gov.uk/cyberessentials/overview
 

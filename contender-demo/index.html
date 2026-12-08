@@ -1052,11 +1052,11 @@
 <script>
 /* ================= SHARED REFERENCE DATA ================= */
 var TIME_TO_COMPLY = {
-  "ISO 9001":12, "ISO 14001":10, "ISO 45001":12, "ISO 27001":18,
-  "Cyber Essentials":2, "Cyber Essentials Plus":6,
+  "ISO 9001":26, "ISO 14001":33, "ISO 45001":39, "ISO 27001":28,
+  "Cyber Essentials":4, "Cyber Essentials Plus":6,
   "Supply Chain Security Attestation":8, "Carbon Reduction Plan":3,
   "Modern Slavery Statement":1, "Quality Management Evidence":4
-}; /* weeks */
+}; /* weeks: the midpoint of each range published on the homepage (Cyber Essentials 2-6 weeks, Plus 4-8 weeks, ISO 9001 4-8 months, ISO 27001 4-9 months, ISO 14001 5-10 months, ISO 45001 6-12 months). A requirement already in progress can carry its own weeks value. */
 
 var ALLIANCE = [
   {n:"Cyber Security & Managed IT", c:"var(--teal)", d:"Cyber Essentials, monitoring, MSP support"},
@@ -1099,7 +1099,7 @@ essexboys:{
      note:"H&S policy overdue a review. No Carbon Reduction Plan, no GDPR documentation on file."}
   ],
   attention:[
-    {t:"No ISO 9001 held — blocks 3 of your 4 live tender matches",s:"Every framework above £150k lists it as mandatory",rag:"r",btn:"Start ISO 9001"},
+    {t:"No ISO 9001 held — blocks the depot refit tender and the Fire & Rescue framework in your pipeline",s:"Every framework above £150k lists it as mandatory, and it typically takes four to eight months",rag:"r",btn:"Start ISO 9001"},
     {t:"GDPR documentation missing entirely",s:"Basic accountability evidence — ROPA, policy, breach log — not on file",rag:"r",btn:"Refer to specialist"},
     {t:"Cyber Essentials Plus not held — needed for the Motorsport UK framework",s:"Currently the only thing stopping a straightforward bid",rag:"a",btn:"Start CE Plus"},
     {t:"Health & Safety policy 22 months out of review",s:"Self-declared, no evidence of a recent risk assessment refresh",rag:"a",btn:"Review now"}
@@ -1110,20 +1110,20 @@ essexboys:{
       factors:[{l:"Mandatory compliance match",v:100},{l:"Social value readiness",v:40},{l:"Sector & capability fit",v:85},{l:"Contract size fit",v:80},{l:"Competition estimate",v:55}],
       verdict:"BID", reason:"Every mandatory requirement is already met — straightforward. Fleet refurbishment plays to your fabrication strength. Recommend committing bid resource now."},
     {id:"eb2", rag:"a", title:"Motorsport Component Supply — Grassroots Racing Framework", buyer:"Motorsport UK Approved Suppliers", value:"£95,000", sector:"CPV 34320000 — Vehicle parts & accessories", published:"4 days ago", deadlineWeeks:9, deadlineLabel:"63 days", win:52,
-      req:[{name:"ISO 9001", held:false},{name:"Employers Liability", held:true},{name:"Public Liability (£5m)", held:true}],
+      req:[{name:"Cyber Essentials Plus", held:false},{name:"Employers Liability", held:true},{name:"Public Liability (£5m)", held:true}],
       factors:[{l:"Mandatory compliance match",v:67},{l:"Social value readiness",v:35},{l:"Sector & capability fit",v:92},{l:"Contract size fit",v:78},{l:"Competition estimate",v:50}],
-      verdict:"BID IF", reason:"You meet everything except ISO 9001. Certification typically takes ~12 weeks; deadline is 9 weeks away — too tight to start from scratch. Recommend fast-tracked certification support to close the gap, or stand down this cycle and target the next round."},
+      verdict:"BID IF", reason:"You meet everything except Cyber Essentials Plus. It typically takes four to eight weeks on top of the Cyber Essentials you already hold, and the deadline is 9 weeks away — tight but achievable if you start this week. Book it through a Cure Alliance cyber partner now, then commit bid resource."},
     {id:"eb3", rag:"r", title:"Bus Fleet Retrofit — Emissions & Telematics Framework", buyer:"Transport for London", value:"£620,000", sector:"CPV 34300000 — Vehicle parts & accessories", published:"3 days ago", deadlineWeeks:5, deadlineLabel:"35 days", win:6,
       req:[{name:"Cyber Essentials Plus", held:false},{name:"ISO 27001", held:false},{name:"Employers Liability", held:true}],
       factors:[{l:"Mandatory compliance match",v:33},{l:"Social value readiness",v:30},{l:"Sector & capability fit",v:70},{l:"Contract size fit",v:60},{l:"Competition estimate",v:40}],
-      verdict:"NO BID", reason:"Two mandatory certifications missing, one of which needs 18 weeks. No realistic path to compliance inside 5 weeks — connected-vehicle telemetry data pushes this into a higher information-security tier. Stand down — build the cyber and information security case now for the next cycle."},
-    {id:"eb4", rag:"a", title:"Alloy Fabrication — Local Authority Depot Refit", buyer:"Basildon Borough Council", value:"£145,000", sector:"CPV 44316000 — Metal goods", published:"9 days ago", deadlineWeeks:7, deadlineLabel:"49 days", win:48,
+      verdict:"NO BID", reason:"Two mandatory certifications missing, and ISO 27001 typically takes four to nine months. No realistic path to compliance inside 5 weeks — connected-vehicle telemetry data pushes this into a higher information-security tier. Stand down — build the cyber and information security case now for the next cycle."},
+    {id:"eb4", rag:"r", title:"Alloy Fabrication — Local Authority Depot Refit", buyer:"Basildon Borough Council", value:"£145,000", sector:"CPV 44316000 — Metal goods", published:"9 days ago", deadlineWeeks:7, deadlineLabel:"49 days", win:12,
       req:[{name:"ISO 9001", held:false},{name:"Employers Liability", held:true},{name:"Public Liability (£5m)", held:true}],
       factors:[{l:"Mandatory compliance match",v:67},{l:"Social value readiness",v:38},{l:"Sector & capability fit",v:88},{l:"Contract size fit",v:82},{l:"Competition estimate",v:58}],
-      verdict:"BID IF", reason:"Same ISO 9001 blocker as your other conditional bid — one certification unlocks both. Recommend treating ISO 9001 as this month's single priority."}
+      verdict:"NO BID", reason:"ISO 9001 is the only gap, but it typically takes four to eight months and the deadline is 7 weeks away. Stand down this round and start ISO 9001 now — it also unlocks the Fire & Rescue framework in your pipeline."}
   ],
   pipeline:[
-    {id:"ebp1", title:"Essex Fire & Rescue — Vehicle Fabrication Framework", buyer:"Essex County Fire & Rescue Service", value:"Est. £300k+", expected:"Forecast ~5 months out", note:"Early pipeline notice. Will require ISO 9001. Starting certification now positions you for this and the two conditional bids above.", action:"Begin ISO 9001 — refer to ISO specialist"}
+    {id:"ebp1", title:"Essex Fire & Rescue — Vehicle Fabrication Framework", buyer:"Essex County Fire & Rescue Service", value:"Est. £300k+", expected:"Forecast ~5 months out", note:"Early pipeline notice. Will require ISO 9001. ISO 9001 typically takes four to eight months, so starting now is the only way to be ready for this one and for the next round of the depot work above.", action:"Begin ISO 9001 — refer to ISO specialist"}
   ],
   alerts:[
     {id:"eba1", help:"Speak to Rob about a Cure Alliance cyber specialist who can switch on daily vulnerability scanning and keep your patches inside the 14-day window.", sev:"r", reg:"NCSC", regl:"UK Government", title:"Cyber compliance is now a daily obligation, not annual", changed:"Flagged security patches must be applied within 14 days under the UK Cyber Security & Resilience Bill. An annual Cyber Essentials certificate alone is no longer sufficient.", effective:"Phased from 2026", affected:"Cyber Essentials Certificate", days:"Ongoing", action:"No daily scanning currently active — set this up before it becomes a bid blocker.", specialist:"Cyber Security / Managed IT"},
@@ -1214,7 +1214,7 @@ helix:{
       factors:[{l:"Mandatory compliance match",v:100},{l:"Social value readiness",v:85},{l:"Sector & capability fit",v:96},{l:"Contract size fit",v:80},{l:"Competition estimate",v:62}],
       verdict:"BID", reason:"Environmental accreditation makes this close to a formality. Recommend bidding and leading on your ISO 14001 evidence."},
     {id:"hx3", rag:"a", title:"National River & Flood Risk Machinery — Tier 1 Infrastructure Framework", buyer:"Environment Agency", value:"£22,000,000", sector:"CPV 45246000 — River works & flood protection", published:"14 days ago", deadlineWeeks:9, deadlineLabel:"63 days", win:64,
-      req:[{name:"ISO 27001", held:false},{name:"Cyber Essentials Plus", held:true},{name:"ISO 9001", held:true},{name:"Employers Liability", held:true}],
+      req:[{name:"ISO 27001", held:false, weeks:8},{name:"Cyber Essentials Plus", held:true},{name:"ISO 9001", held:true},{name:"Employers Liability", held:true}],
       factors:[{l:"Mandatory compliance match",v:75},{l:"Social value readiness",v:80},{l:"Sector & capability fit",v:88},{l:"Contract size fit",v:70},{l:"Competition estimate",v:45}],
       verdict:"BID IF", reason:"This is the framework that used to be out of reach entirely. ISO 27001 completes in 8 weeks — inside the 9-week deadline with a 1-week margin. Conditional but achievable: this is the ceiling the original turnaround investment was aimed at breaking through."},
     {id:"hx4", rag:"g", title:"NHS Estates — Grounds & Agricultural Machinery Supply", buyer:"NHS Supply Chain", value:"£860,000", sector:"CPV 16000000 — Agricultural machinery", published:"11 days ago", deadlineWeeks:10, deadlineLabel:"70 days", win:79,
@@ -1314,7 +1314,7 @@ ironbridge:{
     {name:"H&S, Sustainability & Data", color:"var(--green)", rag:"g", score:"81", note:"H&S current, GDPR documentation in place, social value pack in active use."}
   ],
   attention:[
-    {t:"ISO 27001 still not held — the one gap blocking the Network Rail framework below",s:"An 18-week certification — worth starting even for the next cycle",rag:"a",btn:"Start ISO 27001"},
+    {t:"ISO 27001 still not held — the one gap blocking the Network Rail framework below",s:"Typically four to nine months — worth starting now for the next cycle",rag:"a",btn:"Start ISO 27001"},
     {t:"Cyber Essentials Plus renewal in 90 days",s:"No issues expected — routine renewal only",rag:"a",btn:"Review renewal"}
   ],
   tenders:[
@@ -1333,7 +1333,7 @@ ironbridge:{
     {id:"ir4", rag:"r", title:"Structural Steelwork — Digital Signalling Sites Framework", buyer:"Network Rail", value:"£640,000", sector:"CPV 44210000 — Structures & parts of structures", published:"4 days ago", deadlineWeeks:6, deadlineLabel:"42 days", win:11,
       req:[{name:"ISO 27001", held:false},{name:"Cyber Essentials Plus", held:true},{name:"ISO 9001", held:true},{name:"Employers Liability", held:true}],
       factors:[{l:"Mandatory compliance match",v:75},{l:"Social value readiness",v:65},{l:"Sector & capability fit",v:78},{l:"Contract size fit",v:55},{l:"Competition estimate",v:35}],
-      verdict:"NO BID", reason:"ISO 27001 needs 18 weeks; the deadline is 6 weeks away. Stand down this cycle — start certification now to qualify for the follow-on framework in the pipeline below. This is the next ceiling, same as it once was for the whole business."}
+      verdict:"NO BID", reason:"ISO 27001 typically takes four to nine months; the deadline is 6 weeks away. Stand down this cycle — start certification now to qualify for the follow-on framework in the pipeline below. This is the next ceiling, same as it once was for the whole business."}
   ],
   pipeline:[
     {id:"irp1", title:"Structural Steelwork — Digital Signalling Sites Framework — Follow-on Cycle", buyer:"Network Rail", value:"Est. £700k+", expected:"Forecast ~5 months out", note:"Starting ISO 27001 now converts this cycle's No Bid into a qualified bid on the follow-on.", action:"Begin ISO 27001 — refer to ISO specialist"}
@@ -1474,7 +1474,7 @@ function tenderCard(t){
   t.req.forEach(function(r){
     if(!r.held){
       var key=r.name.replace(/ \(.*\)/,'');
-      var w=TIME_TO_COMPLY[key]||4;
+      var w=(r.weeks!=null)?r.weeks:(TIME_TO_COMPLY[key]||4);
       if(w>complyWeeks) complyWeeks=w;
     }
   });
@@ -1488,7 +1488,7 @@ function tenderCard(t){
         '<span class="rc-name">'+r.name+'</span><span class="rag g">Held</span></div>';
     } else {
       var key=r.name.replace(/ \(.*\)/,'');
-      var w=TIME_TO_COMPLY[key]||4;
+      var w=(r.weeks!=null)?r.weeks:(TIME_TO_COMPLY[key]||4);
       return '<div class="req-chip"><span class="rc-ico" style="background:var(--rag-red)">!</span>'+
         '<span class="rc-name">'+r.name+'</span><span class="rc-time">~'+w+' wks to certify</span></div>';
     }
