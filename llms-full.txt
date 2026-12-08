@@ -78,7 +78,7 @@ No, and anyone who promises that is selling you something. Nobody controls a buy
 
 Source: https://yourbestsolution.co.uk/protecting-the-production-line.pdf
 
-An 8-page briefing by Rob Atkins on what the 2026 cyber data means for UK manufacturers and the tenders they want to win. Headline figures it reports: manufacturing took 27.7% of all cyber attacks, the most of any sector for the fifth year running (IBM X-Force 2026); 61% of manufacturing breaches involved ransomware and 61% involved a third party such as a supplier (Verizon DBIR 2026); the Jaguar Land Rover attack cost the UK economy an estimated £2bn and hit around 5,000 supply chain firms (Cyber Monitoring Centre). It covers the five threats that matter most (ransomware, unpatched systems, supply chain attacks, phone and text scams, and intellectual property leaking through AI tools), how attackers get in, what an attack really costs, why a manufacturer is its customers' supply chain risk, and the fixes that make the biggest difference.
+An 8-page briefing by Rob Atkins on what the 2026 cyber data means for UK manufacturers and the tenders they want to win. Headline figures it reports: manufacturing accounted for 27.7% of the cyber incidents IBM X-Force handled, the most of any sector for the fifth year running (IBM X-Force 2026); 61% of manufacturing breaches involved ransomware and 61% involved a third party such as a supplier (Verizon DBIR 2026); the Jaguar Land Rover attack cost the UK economy an estimated £2bn and hit around 5,000 supply chain firms (Cyber Monitoring Centre). It covers the five threats that matter most (ransomware, unpatched systems, supply chain attacks, phone and text scams, and intellectual property leaking through AI tools), how attackers get in, what an attack really costs, why a manufacturer is its customers' supply chain risk, and the fixes that make the biggest difference.
 
 ## Question: Do I need Cyber Essentials to bid for a government contract?
 URL: https://yourbestsolution.co.uk/do-i-need-cyber-essentials.html
@@ -198,7 +198,7 @@ PDF: https://yourbestsolution.co.uk/protecting-the-production-line.pdf
 If you run a UK manufacturing business, your production line is now the most attacked target in the economy, and your cyber position is quietly deciding which tenders you can even bid for. I've spent 30 years selling technology into businesses like yours, and the pattern never changes. The MD knows cyber matters, it sits on the list, then a big order lands and it slips another quarter. This briefing pulls together the latest 2026 figures and keeps only what a busy MD needs: what's hitting manufacturers, what it costs and the handful of things that make the biggest difference. Is that okay? Good, let's get into it.
 
 ### Manufacturing by the numbers, 2026
-- 27.7% of all attacks: Manufacturing took more cyber attacks than any other sector last year, for the fifth year running (IBM X-Force 2026).
+- 27.7% of incidents: Manufacturing accounted for more of the incidents IBM X-Force handled than any other sector last year, for the fifth year running (IBM X-Force 2026).
 - 61% ransomware: Of manufacturing breaches involved ransomware, and malware of some kind was in 75% (Verizon DBIR 2026).
 - 61% third party: Of manufacturing breaches involved a supplier, vendor or partner (Verizon DBIR 2026).
 - £3m per UK breach: The average cost of a UK breach, with about 225 days to find and contain it (IBM UK Cost of a Data Breach 2026). The worldwide average for industrial businesses is £4m.
@@ -343,7 +343,7 @@ Compliance checks, portal submission and post-result debriefs.
 Usually because the answer did not match the question, not because the capability was missing. Evaluators mark quality and method statements against published criteria, in the order they are written. A generic answer that talks about what you do well, rather than what was asked, loses marks even when the evidence exists somewhere in the business. Answer in scoring order, and put a document behind every claim.
 
 **How much is social value worth in a government tender?**
-At least 10% of the total score on central government contracts. Under PPN 002, central government departments, agencies and non-departmental public bodies must give social value a minimum 10% weighting on procurements under the Procurement Act 2023 started on or after 1 October 2025. On a close contest, that 10% is often the whole margin between first and second.
+At least 10% of the total score on central government contracts, and from 1 January 2027 at least 20% on contracts of £5m or more. Under PPN 002, central government departments, agencies and non-departmental public bodies must give social value a minimum 10% weighting on procurements under the Procurement Act 2023 started on or after 1 October 2025. PPN 026 replaces it for procurements starting on or after 1 January 2027: at least 10% on contracts from £1m to under £5m, at least 20% on contracts of £5m or more, and no minimum below £1m. On a close contest, that weighting is often the whole margin between first and second.
 
 **What should a manufacturer have ready before a tender lands?**
 An evidence library you can draw on in minutes. That means current certificates, your insurance schedule, the last two or three years of accounts, your key policies, three recent case studies, a training matrix and, for larger government work, a published Carbon Reduction Plan. Review it every quarter, not the week a bid arrives.
@@ -809,7 +809,7 @@ TUPE readiness, right-to-work checks, grievance procedures and whistleblowing po
 It is a legal requirement if your annual turnover is £36 million or more, under section 54 of the Modern Slavery Act 2015. Many buyers ask smaller suppliers for one anyway, or for a description of how they check their supply chain. Publish it on your website, have a director approve it, and update it every year.
 
 **How do HR policies score in social value?**
-They are where much of the social value score is evidenced. Central government gives social value at least a 10% weighting under PPN 002, and evaluators look for specifics: Real Living Wage, apprenticeships, an equality action plan with targets, and wellbeing support you can describe in detail. Good practice that is not written down scores the same as no practice at all.
+They are where much of the social value score is evidenced. Central government gives social value at least a 10% weighting under PPN 002, rising to at least 20% on contracts of £5m or more from 1 January 2027 under PPN 026, and evaluators look for specifics: Real Living Wage, apprenticeships, an equality action plan with targets, and wellbeing support you can describe in detail. Good practice that is not written down scores the same as no practice at all.
 
 **What HR documents should a manufacturer have before bidding?**
 An equality, diversity and inclusion policy, a Modern Slavery statement, whistleblowing, grievance and disciplinary procedures, compliant employment contracts and consistent right-to-work records. If the contract could involve staff transferring, add a TUPE plan. Review the set once a year.
@@ -961,7 +961,7 @@ Key-person succession planning and audit-ready training documentation.
 A training matrix is a grid showing each person, the skills and qualifications they hold, when they were achieved and when they expire. It turns the claim of a competent workforce into evidence an evaluator can check. Without one, a method statement is just an assertion.
 
 **Do apprenticeships count as social value in tenders?**
-Yes. Skills and employment are among the most common social value themes, and central government gives social value at least a 10% weighting under PPN 002. To score, the commitment has to be specific: how many apprentices, at what level, by when, and how you will report progress.
+Yes. Skills and employment are among the most common social value themes, and central government gives social value at least a 10% weighting under PPN 002, rising to at least 20% on contracts of £5m or more from 1 January 2027 under PPN 026. To score, the commitment has to be specific: how many apprentices, at what level, by when, and how you will report progress.
 
 **Which qualifications matter most on manufacturing tenders?**
 It depends on the contract, but buyers commonly look for IOSH Managing Safely for supervisors, NEBOSH for whoever leads health and safety, relevant NVQs and trade certificates, first aid cover, and equipment tickets such as forklift licences. What matters most is that every certificate is current and on the matrix.
