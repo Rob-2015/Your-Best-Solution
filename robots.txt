@@ -28,6 +28,9 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+User-agent: OAI-AdsBot
+Allow: /
+
 # Anthropic (Claude search, browsing and training)
 User-agent: Claude-SearchBot
 Allow: /
@@ -36,6 +39,9 @@ User-agent: Claude-User
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Agent
 Allow: /
 
 # Perplexity
@@ -73,6 +79,9 @@ User-agent: CCBot
 Allow: /
 
 User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-Agent
 Allow: /
 
 User-agent: Google-CloudVertexBot
