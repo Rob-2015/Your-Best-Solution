@@ -216,6 +216,8 @@
   text-decoration-thickness: 2px;
   text-underline-offset: 4px;
 }
+.ab-why .ab-watch { margin: 1.25rem 0 0; }
+.ab-why .ab-watch a { font-weight: 700; }
 .ab-claim {
   margin: 2rem 0 0;
   max-width: 40ch;
