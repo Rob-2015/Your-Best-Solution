@@ -1031,8 +1031,8 @@
             const reds = CATEGORIES.filter(c => scores.categories[c] < RED_BELOW);
             const weakest = CATEGORIES.reduce((a, b) => (scores.categories[b] < scores.categories[a] ? b : a));
             const opener = "Most manufacturers I meet are losing tenders they should be winning, and the buyer never tells them why.";
-            // The Assessment is a fixed fee, shown openly
-            const feeLine = "The Assessment is a fixed fee of £995 + VAT, whatever the size of your business, and you'll know exactly what you get before you commit.";
+            // No price and no mention of company size anywhere in the Screening or its email
+            const commitLine = "You'll know exactly what you get before you commit.";
 
             if (reds.length) {
                 const which = reds.length === 1
@@ -1045,7 +1045,7 @@
                         `${opener} Your results show where some of those marks are likely going.`,
                         `You scored ${overall}%. The number I'd focus on, though, is ${which}. In a real evaluation, one red area can knock you out on its own, even when everything else looks healthy. Buyers don't average it out. They simply stop scoring you.`,
                         "Seven questions can only give you the headline. The Comprehensive Health Assessment goes through your actual tender catalogue: every document a buyer will ask you for, how your delivery methodology reads to an evaluator, and what's missing. The good, the bad and the ugly.",
-                        `${feeLine} Put that against the cost of writing one bid that was never going to win, or the value of one contract you should have won, and it pays for itself very quickly.`,
+                        `${commitLine} Put the Assessment against the cost of writing one bid that was never going to win, or the value of one contract you should have won, and it pays for itself very quickly.`,
                         "If the Assessment shows real gaps, the next step is a full review. A senior bid manager, who has spent 15 years scoring tenders from the buyer's side of the table, personally goes through your submissions and pinpoints exactly what needs fixing. You won't be left with a list and told to get on with it. As part of our service, we bring in vetted manufacturing specialists to close each gap, so you go into your next tender 100% ready to compete for the win."
                     ]
                 };
@@ -1062,7 +1062,7 @@
                         `${opener} The good news is your foundations look solid: you scored ${overall}%.`,
                         "Here's the uncomfortable bit. Firms with healthy scores still lose, usually on the detail. A method statement that doesn't answer the question asked, evidence that's out of date, or social value that reads like a promise rather than a plan. A screening can't see any of that. An evaluator sees all of it.",
                         assessment,
-                        `${feeLine} When you're already this close, the difference between second place and winning is usually a handful of marks, and that's exactly what this finds.`,
+                        `${commitLine} When you're already this close, the difference between second place and winning is usually a handful of marks, and that's exactly what this finds.`,
                         review
                     ]
                 };
@@ -1075,7 +1075,7 @@
                     `${opener} There's no single red area dragging you down, but at ${overall}% there are gaps a sharper competitor will exploit, and ${weakest} at ${rounded[weakest]}% is where I'd look first.`,
                     "Here's the uncomfortable bit. Firms without a single red flag still lose, usually on the detail. A method statement that doesn't answer the question asked, evidence that's out of date, or social value that reads like a promise rather than a plan. A screening can't see any of that. An evaluator sees all of it.",
                     assessment,
-                    `${feeLine} The difference between second place and winning is usually a handful of marks, and that's exactly what this finds.`,
+                    `${commitLine} The difference between second place and winning is usually a handful of marks, and that's exactly what this finds.`,
                     review
                 ]
             };
