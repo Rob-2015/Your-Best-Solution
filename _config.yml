@@ -1,0 +1,4 @@
+# Keep these on GitHub but do not publish them as web pages
+exclude:
+  - DESIGN.md
+  - CLAUDE.md
