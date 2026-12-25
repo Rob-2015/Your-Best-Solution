@@ -28,7 +28,7 @@ Owner-managed and mid-sized manufacturers with 10 to 500 employees, anywhere in 
 
 ### Why do manufacturers lose tenders before their price is even read?
 
-Because most tenders start with pass-or-fail gates. Financial standing is often checked automatically, typically against around twice the annual contract value. Then come the certificates and policies: Cyber Essentials, ISO 9001, health and safety accreditation, the right insurance cover levels, a Modern Slavery statement and a Carbon Reduction Plan. Miss one and the bid can be screened out before anyone reads your method statement or your price. Manufacturers rarely lose because they can't do the work. They lose because they can't prove they're ready.
+Because most tenders start with pass-or-fail gates. Financial standing is often checked automatically, typically against around twice the annual contract value, a common yardstick, not a law. Then come the certificates and policies: Cyber Essentials, ISO 9001, health and safety accreditation, the right insurance cover levels, a Modern Slavery statement and a Carbon Reduction Plan. Miss one and the bid can be screened out before anyone reads your method statement or your price. Manufacturers rarely lose because they can't do the work. They lose because they can't prove they're ready.
 
 ### Do I need Cyber Essentials to bid for public sector contracts?
 
@@ -432,7 +432,7 @@ Source: https://yourbestsolution.co.uk/financial-standing.html
 
 **Proving you'll still be trading when the contract ends.**
 
-Financial standing is the first thing a buyer checks, and it is often automated. A threshold gets set — typically twice the annual contract value — and bids below it never reach a human reader.
+Financial standing is the first thing a buyer checks, and it is often automated. Twice the annual contract value is a common yardstick, not a law, but fall below it and you can expect harder questions.
 
 ### What it costs you to leave alone
 
@@ -493,7 +493,7 @@ Credit rating management and cloud accounting built for contract-specific report
 ### Common questions about financial standing
 
 **How much turnover do I need to bid for a contract?**
-Buyers commonly set a minimum turnover of around twice the annual contract value, and many check it automatically. If a contract is worth more than half your turnover, expect your accounts to be scrutinised closely. Check the selection questionnaire for the exact figure on every tender, because it varies.
+Twice the annual contract value is a common yardstick, not a law, and many buyers check turnover automatically. If a contract is worth more than half your turnover, expect your accounts to be scrutinised closely. Check the selection questionnaire for the exact figure on every tender, because it varies.
 
 **What financial evidence do buyers ask for?**
 Usually your last two or three years of filed accounts, plus management accounts if your statutory accounts are out of date. Many buyers also run a credit check through a credit reference agency, and some ask for a bank reference. Make sure what you declare in the bid matches exactly what Companies House shows.
