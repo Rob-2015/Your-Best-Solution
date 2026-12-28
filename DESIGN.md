@@ -97,7 +97,7 @@ A manufacturing MD should know within one screen what YBSL does, who it is for a
 ## 6. Hero
 
 - Headline, one-line promise, short paragraph and all three buttons come before the picture.
-- The three buttons are equal width in one full-width row under "Starts with a free 30-minute discussion call", in this order: Read the free guide, Take the free Screening, Book your Comprehensive Health Assessment. Only the booking button is orange. On a phone they stack in the same order.
+- The three buttons are equal width in one full-width row under "Starts with a free 30-minute discussion call", in this order: Download the free guide, Take the free Screening, Book your Comprehensive Health Assessment. Only the booking button is orange. On a phone they stack in the same order.
 - All three buttons must be visible without scrolling on a 1440 x 900 laptop and on a phone.
 - The hospital picture runs the full container width so the job titles can be read.
 
