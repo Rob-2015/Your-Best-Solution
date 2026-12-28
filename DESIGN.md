@@ -96,8 +96,9 @@ A manufacturing MD should know within one screen what YBSL does, who it is for a
 
 ## 6. Hero
 
-- Headline, one-line promise, short paragraph and both buttons come before the picture.
-- Both buttons must be visible without scrolling on a 1440 x 900 laptop and on a phone.
+- Headline, one-line promise, short paragraph and all three buttons come before the picture.
+- The three buttons are equal width in one full-width row under "Starts with a free 30-minute discussion call", in this order: Read the free guide, Take the free Screening, Book your Comprehensive Health Assessment. Only the booking button is orange. On a phone they stack in the same order.
+- All three buttons must be visible without scrolling on a 1440 x 900 laptop and on a phone.
 - The hospital picture runs the full container width so the job titles can be read.
 
 ## 7. Buttons
@@ -133,7 +134,7 @@ A manufacturing MD should know within one screen what YBSL does, who it is for a
 ## 11. Check before anything goes live
 
 1. Is there only one filled orange button on each screen, not counting play buttons?
-2. Can both hero buttons be seen without scrolling?
+2. Can all three hero buttons be seen without scrolling?
 3. Outside the original sections, does everything line up on the same left edge?
 4. Does all new text pass 4.5:1 contrast?
 5. Does it work at 390px wide with no sideways scrolling?
