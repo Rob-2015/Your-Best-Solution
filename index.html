@@ -608,9 +608,9 @@ blockquote:not(:where(.old,.old *)){margin-top:28px;font:700 24px/1.4 var(--head
 .time li:not(:where(.old,.old *)){padding:16px 0;border-top:1px solid var(--line)}
 .time b:not(:where(.old,.old *)){font:800 20px/1.3 var(--head);color:var(--navy)}
 .time p:not(:where(.old,.old *)){font-size:17px;color:var(--soft)}
-.guides:not(:where(.old,.old *)){list-style:none;padding:0;margin-top:36px}
-.guides li:not(:where(.old,.old *)){display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:32px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
-.guides img:not(:where(.old,.old *)){width:200px;height:130px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid var(--line);background:#E3EAF6}
+.guides:not(:where(.old,.old *)){list-style:none;padding:0;margin-top:36px;display:grid;grid-auto-rows:1fr}
+.guides li:not(:where(.old,.old *)){display:grid;grid-template-columns:352px minmax(0,1fr) 200px;gap:32px;align-items:center;padding:24px 0;border-top:1px solid var(--line)}
+.guides img:not(:where(.old,.old *)){width:100%;height:auto;aspect-ratio:16/9;border-radius:10px;border:1px solid var(--line);background:#E3EAF6}
 .guides p:not(:where(.old,.old *)){font-size:17px;color:var(--soft);margin-top:6px;max-width:40em}
 .guides .links:not(:where(.old,.old *)){display:flex;flex-direction:column;gap:8px;font:700 16px/1.4 var(--head);white-space:nowrap}
 .faq:not(:where(.old,.old *)){margin-top:32px;max-width:960px}
@@ -662,9 +662,10 @@ html:not(:where(.old,.old *)){scroll-padding-top:84px}
 .row:not(:where(.old,.old *)){grid-template-columns:minmax(0,1fr) auto;gap:8px 16px}
 .row .track:not(:where(.old,.old *)),.row .scale:not(:where(.old,.old *)){grid-column:1/-1;order:3}
 .axis>span:not(:where(.old,.old *)){display:none}
-.guides li:not(:where(.old,.old *)){grid-template-columns:140px minmax(0,1fr);gap:20px}
-.guides img:not(:where(.old,.old *)){width:140px;height:96px}
-.guides .links:not(:where(.old,.old *)){grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:8px 24px;white-space:normal}
+.guides li:not(:where(.old,.old *)){grid-template-columns:300px minmax(0,1fr);gap:12px 24px;align-content:center}
+.guides img:not(:where(.old,.old *)){grid-row:1/3}
+.guides li>div:not(.links):not(:where(.old,.old *)){align-self:end}
+.guides .links:not(:where(.old,.old *)){grid-column:2;align-self:start}
 }
 @media (max-width:620px){
 .wrap:not(:where(.old,.old *)){padding-left:20px;padding-right:20px}
@@ -680,7 +681,10 @@ h3:not(:where(.old,.old *)){font-size:20px}
 .g4:not(:where(.old,.old *)),.svc:not(:where(.old,.old *)),.foot:not(:where(.old,.old *)){grid-template-columns:minmax(0,1fr)}
 .svc:not(:where(.old,.old *)){gap:10px}
 .svc a:not(:where(.old,.old *)){padding:16px}
-.guides li:not(:where(.old,.old *)){grid-template-columns:minmax(0,1fr)}
+.guides:not(:where(.old,.old *)){grid-auto-rows:auto}
+.guides li:not(:where(.old,.old *)){grid-template-columns:minmax(0,1fr);gap:16px}
+.guides img:not(:where(.old,.old *)){grid-row:auto}
+.guides .links:not(:where(.old,.old *)){grid-column:1;gap:12px}
 details p:not(:where(.old,.old *)){padding-right:0}
 blockquote:not(:where(.old,.old *)){font-size:21px}
 }
@@ -1135,9 +1139,13 @@ picture:where(.old,.old *){display: contents;}
 <h2>One Password. 700 Jobs.</h2>
 <a class="media" style="margin-top:28px" data-yt="KiZF7GIAs6Q" data-q="start=33&amp;end=89&amp;cc_load_policy=1&amp;cc_lang_pref=en" href="https://www.youtube.com/watch?v=KiZF7GIAs6Q&amp;t=33s" aria-label="Play the BBC News report"><img loading="lazy" src="ransomware-report-thumb.webp" width="874" height="491" alt=""><span class="play"></span></a>
 <p class="mcap">Click to play the BBC News report, one minute</p>
+<a class="btn main" style="margin-top:24px" href="mailto:rob@yourbestsolution.co.uk?subject=75%25%20Cyber%20Essentials%20discount">Ask me about the government's 75% Cyber Essentials discount</a>
+<p class="small" style="margin-top:12px">For businesses with fewer than 250 staff that haven't held Cyber Essentials in the last four years. Ends March 2027, or sooner if the money runs out.</p>
 </div>
 <div class="stack">
 <p>In June 2025 I sat in a room at the Gherkin at a CyberSmart event and heard how <a href="https://www.bbc.co.uk/news/articles/cx2gx28815wo">KNP Logistics</a>, a 158-year-old firm turning over roughly £100 million, lost 700 jobs after attackers got in through one employee's password. It wasn't a clever attack, just one credential.</p>
+<p>Reports since say there was no multi-factor authentication, the second check that stops a guessed password being enough on its own. Cyber Essentials looks at exactly this: your password rules, protection against repeated guessing and multi-factor authentication on cloud services. Those are the gaps it's designed to catch, and closing them could well have stopped this attack.</p>
+<p>Buyers are asking for it. Many councils, NHS bodies, defence primes and Tier 1 manufacturers now want Cyber Essentials as standard, yet only 5% of UK businesses hold it.</p>
 <p>I'd already spent thirty years watching capable manufacturers lose ground, not on what they could deliver but on what they couldn't prove. Most manufacturers with 10 to 500 people are ticking those boxes alone, one specialist at a time, and often after the tender has closed. So I started Your Best Solution.</p>
 <blockquote>Manufacturers don't lose contracts because they can't do the work. They lose them because they can't prove they're ready.</blockquote>
 </div>
@@ -1148,13 +1156,13 @@ picture:where(.old,.old *){display: contents;}
 <h2>Guides For UK Manufacturers</h2>
 <p class="intro">Read your business the way a buyer does. Read each guide online, or download the PDF to pass to your board. <a href="resources.html">See all guides and resources</a>.</p>
 <ul class="guides">
-<li><img loading="lazy" src="why-good-manufacturers-lose-tenders-cover.webp" alt="" style="object-fit:contain;height:auto;aspect-ratio:960/540"><div><h3>Free Guide: Why Good Manufacturers Lose Tenders</h3><p>Mark your own business on the seven things buyers check, and see whether you're red, amber or green. 20 pages, no email needed. Save it to your phone or computer to use the tick boxes.</p></div><div class="links"><a href="why-good-manufacturers-lose-tenders.pdf" download>Download the PDF</a></div></li>
-<li><img loading="lazy" src="how-we-get-you-tender-ready-cover.webp" alt="" style="object-fit:contain;height:auto;aspect-ratio:960/540"><div><h3>How We Get UK Manufacturers Tender-Ready</h3><p>Why good manufacturers get rejected before the price is read, the steps to put it right, and two short films. Six pages.</p></div><div class="links"><a href="how-we-get-you-tender-ready.pdf">Open the PDF</a></div></li>
-<li><img loading="lazy" src="ftse-350-cyber-letter-cover.webp" alt=""><div><h3>The Government's FTSE 350 Cyber Letter</h3><p>Ministers asked the UK's biggest companies to require Cyber Essentials in their supply chains. What it means if you supply them.</p></div><div class="links"><a href="ftse-350-cyber-letter-for-manufacturers.html">Read the article</a><a href="ftse-350-cyber-letter-for-manufacturers.pdf">Download the PDF</a></div></li>
-<li><img loading="lazy" src="assets/film-why-manufacturers-lose-tenders.webp" alt="" style="object-fit:contain;height:auto;aspect-ratio:960/540"><div><h3>Why Manufacturing Bids Lose</h3><p>Most manufacturing bids are lost before anyone reads the price. The seven reasons I see most often, and what fixes each one.</p></div><div class="links"><a href="why-manufacturing-bids-lose.html">Read the seven reasons</a></div></li>
-<li><img loading="lazy" src="protecting-the-production-line-cover.webp" alt=""><div><h3>Protecting The Production Line</h3><p>The five cyber threats that matter most to manufacturers, what an attack really costs, and the handful of fixes that make the biggest difference.</p></div><div class="links"><a href="protecting-the-production-line.html">Read it online</a><a href="protecting-the-production-line.pdf">Download the PDF</a></div></li>
-<li><img loading="lazy" src="compliance-reality-cover.webp" alt=""><div><h3>The Compliance Reality For UK Manufacturers</h3><p>What fines a manufacturer, what costs it the contract and what is coming over the next five years.</p></div><div class="links"><a href="compliance-reality-for-uk-manufacturers.html">Read it online</a><a href="compliance-reality-for-uk-manufacturers.pdf">Download the PDF</a></div></li>
-<li><img loading="lazy" src="cure-alliance-specialists-cover.webp" alt=""><div><h3>16 Services. One Plan.</h3><p>All 16 services in four groups, one page each.</p></div><div class="links"><a href="16-services-one-plan.html">Read it online</a><a href="cure-alliance-specialists.pdf">Download the PDF</a></div></li>
+<li><img loading="lazy" src="assets/guides/why-good-manufacturers-lose-tenders.webp" width="1056" height="594" alt="Why you weren't picked"><div><h3>Free Guide: Why Good Manufacturers Lose Tenders</h3><p>Mark your own business on the seven things buyers check, and see whether you're red, amber or green. 20 pages, no email needed. Save it to your phone or computer to use the tick boxes.</p></div><div class="links"><a href="why-good-manufacturers-lose-tenders.pdf" download>Download the PDF</a></div></li>
+<li><img loading="lazy" src="assets/guides/how-we-get-you-tender-ready.webp" width="1056" height="594" alt="Get tender ready"><div><h3>How We Get UK Manufacturers Tender-Ready</h3><p>Why good manufacturers get rejected before the price is read, the steps to put it right, and two short films. Six pages.</p></div><div class="links"><a href="how-we-get-you-tender-ready.pdf">Open the PDF</a></div></li>
+<li><img loading="lazy" src="assets/guides/ftse-350-cyber-letter.webp" width="1056" height="594" alt="The cyber letter explained"><div><h3>The Government's FTSE 350 Cyber Letter</h3><p>Ministers asked the UK's biggest companies to require Cyber Essentials in their supply chains. What it means if you supply them.</p></div><div class="links"><a href="ftse-350-cyber-letter-for-manufacturers.html">Read the article</a><a href="ftse-350-cyber-letter-for-manufacturers.pdf">Download the PDF</a></div></li>
+<li><img loading="lazy" src="assets/guides/why-manufacturing-bids-lose.webp" width="1056" height="594" alt="Can you prove it?"><div><h3>Why Manufacturing Bids Lose</h3><p>Most manufacturing bids are lost before anyone reads the price. The seven reasons I see most often, and what fixes each one.</p></div><div class="links"><a href="why-manufacturing-bids-lose.html">Read the seven reasons</a></div></li>
+<li><img loading="lazy" src="assets/guides/protecting-the-production-line.webp" width="1056" height="594" alt="Protect your line"><div><h3>Protecting The Production Line</h3><p>The five cyber threats that matter most to manufacturers, what an attack really costs, and the handful of fixes that make the biggest difference.</p></div><div class="links"><a href="protecting-the-production-line.html">Read it online</a><a href="protecting-the-production-line.pdf">Download the PDF</a></div></li>
+<li><img loading="lazy" src="assets/guides/compliance-reality.webp" width="1056" height="594" alt="What is coming next"><div><h3>The Compliance Reality For UK Manufacturers</h3><p>What fines a manufacturer, what costs it the contract and what is coming over the next five years.</p></div><div class="links"><a href="compliance-reality-for-uk-manufacturers.html">Read it online</a><a href="compliance-reality-for-uk-manufacturers.pdf">Download the PDF</a></div></li>
+<li><img loading="lazy" src="assets/guides/16-services-one-plan.webp" width="1056" height="594" alt="16 services, one plan"><div><h3>16 Services. One Plan.</h3><p>All 16 services in four groups, one page each.</p></div><div class="links"><a href="16-services-one-plan.html">Read it online</a><a href="cure-alliance-specialists.pdf">Download the PDF</a></div></li>
 </ul>
 </div></section>
 
@@ -1251,7 +1259,7 @@ picture:where(.old,.old *){display: contents;}
 </div>
 </main>
 <div class="old">
-<footer class="footer" style="background: #10203F; color: #fff; padding: 3rem 0 2rem; margin-top: 4rem; border-top: 1px solid rgba(232, 119, 34, 0.2);">
+<footer class="footer" style="background: #10203F; color: #fff; padding: 3rem 0 2rem; margin-top: 0; border-top: 1px solid rgba(232, 119, 34, 0.2);">
   <div class="wrap">
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-bottom: 2rem;">
 
