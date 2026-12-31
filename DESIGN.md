@@ -66,7 +66,7 @@ A manufacturing MD should know within one screen what YBSL does, who it is for a
 - White is the default background and pale blue `tint` is the alternative. The only other backgrounds are the cream FAQs, the dark blue booking section and the dark blue footer.
 - Headlines are navy, whole headline, one colour. The two exceptions are "Keep Up Or Give Up" and the booking headline, which are part orange.
 - `action` orange means "click here" or "play". One filled orange button per screen, not counting play buttons.
-- Orange also appears in the logo, the word Best, the strapline "Every Step. Every Specialist. Every Time.", the service card taglines and side lines, and the original sections. Nowhere else.
+- Orange also appears in the logo, the word Best, the strapline "Every Step. Every Specialist. Every Time.", the Compliance And Standards tab in the picker (`action` orange), and the original sections. Nowhere else.
 - Text must be easy to read against its background: at least 4.5:1 (WCAG AA). White text on #E87722 scores 2.96:1, so never use it on a button.
 - Approved exception to that: the #E87722 orange text in the header and the original sections. Do not add more of it.
 - For sequences use navy, orange, teal, green, then purple as a fifth. Do not colour things at random.
@@ -97,7 +97,7 @@ A manufacturing MD should know within one screen what YBSL does, who it is for a
 ## 6. Hero
 
 - Headline, one-line promise, short paragraph and all three buttons come before the picture.
-- The three buttons are equal width in one full-width row under "Starts with a free 30-minute discussion call", in this order: Download the free guide, Take the free Screening, Book your Comprehensive Health Assessment. Only the booking button is orange. On a phone they stack in the same order.
+- The three buttons are equal width in one full-width row under "Starts with a free 30-minute discussion call", in this order: Download the free guide, Take the free Screening, Book a free 30-minute call. Only the booking button is orange. On a phone they stack in the same order.
 - All three buttons must be visible without scrolling on a 1440 x 900 laptop and on a phone.
 - The hospital picture runs the full container width so the job titles can be read.
 
@@ -120,7 +120,8 @@ A manufacturing MD should know within one screen what YBSL does, who it is for a
 - Real photo of Rob wherever he speaks in the first person.
 - Never crop the hospital picture, and never add a caption to it without Rob's approval.
 - The homepage has two hospital pictures: the hero and the Cure Alliance Hospital diagram. Do not add a third.
-- The diagram is followed by all 16 service cards: title across the top, uncropped picture, text, then the button. The whole card is clickable and opens in the same tab.
+- The diagram leads with the real job title, with the hospital role underneath, and a line below says the hospital pictures are illustrations.
+- The diagram is followed by the picker: four group tabs, one large uncropped picture and a row for each service, worded as the question a buyer asks. Pointing at a row changes the picture. Clicking a row or the picture opens that service page in the same tab. All 16 services stay in the page code so search engines can read them.
 - Screening subjects sit in navy rounded boxes with white lettering, with a link to the example report.
 - Testimonials must be real, named and approved by the client.
 
